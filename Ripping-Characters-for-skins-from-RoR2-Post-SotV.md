@@ -4,7 +4,7 @@ You'll need:
 * AssetStudio
 * Blender
   * (Make sure to use a version before 3.0. There were some changes made to python functions which cause errors with scripts we will be running. I personally use 2.93.5)
-* [.py scripts from here](https://github.com/RuneFox237/DynamicSkins/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
+* [.py scripts from here](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
 
 ## Workflow
 Open Up Asset Studio
@@ -43,7 +43,7 @@ Import your model by going to
 
 File -> Import -> fbx - and select the model you exported
 
-[Now you'll want to go and get the relevant script from here](https://github.com/RuneFox237/DynamicSkins/tree/main/RoR2_SotV%20Blender%20Scripts)
+[Now you'll want to go and get the relevant script from here](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts)
 
 go to the Scripting tab in blender and hit new
 
