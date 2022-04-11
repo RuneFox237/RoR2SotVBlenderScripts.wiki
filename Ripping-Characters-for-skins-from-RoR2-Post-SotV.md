@@ -3,8 +3,9 @@ I'll be going over how I pull the survivor meshes and armatures from RoR2 post S
 You'll need:
 * AssetStudio
 * Blender
-  * (Make sure to use a version before 3.0. There were some changes made to python functions which cause errors with scripts we will be running. I personally use 2.93.5)
+  * The two blender version that are known to work currently are blender 2.9X and 3.X, make sure you're using one of these. I personally use 2.93.5.
 * [.py scripts from here](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
+  * (Make sure to use to use the scripts for the version of blender that you have.)
 
 ## Workflow
 Open Up Asset Studio
