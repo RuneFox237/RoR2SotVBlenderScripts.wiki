@@ -38,17 +38,21 @@ Save it in a location you can easily access later.
 
 ![image](https://user-images.githubusercontent.com/8129796/158085481-84c95e05-06ed-4d33-b92a-abe4ae7af92e.png)
 
-Now open up blender
+NOTE: Textures are not ripped when using this method.
+
+For ripping textures, [see this guide](https://github.com/RuneFox237/RoR2SotVBlenderScripts/wiki/Ripping-Textures)
+
+## Importing the model into Blender
 
 Import your model by going to 
 
 File -> Import -> fbx - and select the model you exported
 
-[Now you'll want to go and get the relevant script from here](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts)
+[Now you'll want to go and get the relevant script for your survivor from here, make sure you grab the right script for your survivor and version of blender.](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts)
 
 go to the Scripting tab in blender and hit new
 
-Paste the code for the relevant skin from above in here and hit the play button at the top.
+Paste the code for the relevant skin from above into the scripting tab and hit the play button at the top.
 
 ![image](https://user-images.githubusercontent.com/8129796/158085842-5b9756d5-4907-4d14-8d8c-872ca9e90e4c.png)
 
