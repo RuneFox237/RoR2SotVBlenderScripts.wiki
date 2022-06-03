@@ -1,7 +1,7 @@
 I'll be going over how I pull the survivor meshes and armatures from RoR2 post SotV update. It's mostly the same as how we did it pre-SotV but the location is different.
 
 You'll need:
-* AssetStudio
+* [AssetStudio](https://github.com/Perfare/AssetStudio/releases)
 * Blender
   * The two blender version that are known to work currently are blender 2.9X and 3.X, make sure you're using one of these. I personally use 2.93.5.
 * [.py scripts from here](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts) to fix the models/armatures
